@@ -4,7 +4,7 @@
 set -e
 [ $# -eq 2 ] || { echo "usage: sh scripts/demo.sh WEEK1 WEEK2"; exit 2; }
 step() {
-    printf '\n$ crashcat %s ' "$*"
+    printf '\n$ crashcat %s ' "$*" >&2  # stderr, so a pipe cannot hold the prompt back
     read -r _
     python3 -m crashcat --db demo.db "$@"
 }
