@@ -3,6 +3,8 @@
 A command line program that groups crash reports into issues, tracks them across weekly files and
 lists them with the issues hurting the most people first. [DESIGN.md](DESIGN.md) explains the decisions.
 
+**[Watch the demo](https://drive.google.com/file/d/10wm8RExfImVOscnWHssDyVeRcrfHVuRS/view?usp=sharing)** (under 5 minutes): two weekly files processed in order, and one issue in detail.
+
 ## Install
 
 You need Python 3.9 or newer (`python3 --version`) and nothing else: there are no dependencies to
