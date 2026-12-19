@@ -86,8 +86,10 @@ standard library, so Linux and Windows should work, but I have not tested them.
 
 ## How AI was used
 
-I used Claude Code (Claude Opus 5.5) throughout: to explore the dataset, design the grouping rules, and
-write the code, tests and documents. The figures in DESIGN.md come from running the scripts above.
+I used Claude Code (Claude Opus 5.5) to explore the dataset, propose the design, and write the code, tests
+and documents. I reviewed the main design decisions: how reports are grouped, how renamed code keeps its
+issue, why issue IDs are permanent, and how importance is measured. The figures in DESIGN.md come from
+running the scripts above.
 
 ## Assumptions
 
