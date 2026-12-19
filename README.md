@@ -9,7 +9,7 @@ You need Python 3.9 or newer (`python3 --version`) and nothing else: there are n
 install. If you don't have Python, get it from [python.org](https://www.python.org/downloads/).
 
 ```sh
-git clone <this repository>
+git clone https://github.com/salvatoreOm/crash-report-categoriser.git
 cd crash-report-categoriser
 ```
 
@@ -17,9 +17,18 @@ On Windows, use `python` instead of `python3` in every command.
 
 ## Run
 
-Put the weekly files anywhere; the examples use a `data` folder in this repository, which is not
-committed. The [sample files](https://github.com/Inito-Team/hiring-assignments/blob/main/crash-report-categoriser/sample-data.zip)
-are in `crash-report-categoriser/data` inside the ZIP. Process them in order:
+Put the weekly files anywhere. The examples use a `data` folder in this repository, which is not
+committed. To fill it with the supplied dataset on macOS or Linux:
+
+```sh
+curl -L -o sample-data.zip https://github.com/Inito-Team/hiring-assignments/raw/main/crash-report-categoriser/sample-data.zip
+mkdir -p data
+unzip -j sample-data.zip '*.txt' -d data
+```
+
+On Windows, download the same link in a browser and copy the `.txt` files into `data`.
+
+Then process the files in order:
 
 ```sh
 python3 -m crashcat reset
